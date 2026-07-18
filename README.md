@@ -11,7 +11,7 @@
 - Deterministic validation: pass, errors 0, warnings 0
 - Visual QA: pass
 
-`pet.json` と `spritesheet.webp` がCodex用パッケージです。`qa/` にはコンタクトシート、16方向確認シート、検証JSON、各標準モーションのGIFがあります。
+`pet.json` と `spritesheet.webp` がCodex用パッケージです。
 
 ## Preview gallery
 
